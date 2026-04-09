@@ -1,0 +1,56 @@
+MIT License
+
+Copyright (c) 2025 OSINT Security Research Tool Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+IMPORTANT NOTICE:
+
+This tool is provided for AUTHORIZED SECURITY RESEARCH AND EDUCATIONAL PURPOSES ONLY.
+
+By using this software, you acknowledge and agree that:
+
+1. You will only use this tool for authorized security research, penetration
+   testing, or educational purposes with explicit written permission.
+
+2. Unauthorized use of this tool to scrape, collect, or analyze data without
+   proper authorization may violate laws including but not limited to:
+   - Computer Fraud and Abuse Act (CFAA) in the United States
+   - General Data Protection Regulation (GDPR) in the European Union
+   - California Consumer Privacy Act (CCPA)
+   - Other applicable local, state, and federal laws
+
+3. The authors and contributors of this software:
+   - Are NOT responsible for any misuse or illegal use of this tool
+   - Do NOT condone unauthorized access to computer systems or data
+   - Assume NO liability for any damages, legal consequences, or other issues
+     arising from the use or misuse of this software
+   - Encourage responsible disclosure and ethical security research practices
+
+4. You are solely responsible for:
+   - Obtaining proper authorization before using this tool
+   - Ensuring compliance with all applicable laws and regulations
+   - Your actions and their consequences when using this software
+   - Respecting privacy rights and robots.txt directives
+   - Maintaining ethical standards in security research
+
+USE AT YOUR OWN RISK. Always obtain explicit permission before conducting any
+security research or data collection activities.
